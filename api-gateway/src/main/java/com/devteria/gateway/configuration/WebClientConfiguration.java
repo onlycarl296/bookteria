@@ -24,6 +24,6 @@ public class WebClientConfiguration {
         return httpServiceProxyFactory.createClient(IdentityClient.class);
     }
 
-    // Không giống với FeignClient thì với http interface của spring6 thì ta cần khai báo 1  WebClient và register cái interface này với httpServiceProxy
+    // Không giống với FeignClient thì với http interface của spring6 thì ta cần khai báo 1  WebClient và register cái interface IdentityClient với httpServiceProxy
     // thì nó mới implement được
 }
